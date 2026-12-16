@@ -1,0 +1,35 @@
+---
+title: "Copy Milestones and Sets of Tasks"
+description: "Set up repeated workflows in a few clicks"
+author:
+  - name: Erin Buchanan
+    url: https://aggieerin.com
+    orcid: 0000-0002-9689-4189
+date: 10-09-2026
+categories: [updates]
+citation:
+  url: posts/2026-10-09-copy-tasks-milestones
+image: "../preview_staple.png"
+draft: false
+
+format:
+  html:
+    page-layout: full
+---
+
+## Set It Up Once, Use It Again
+
+Running the same steps for every interview or dataset? You don't have to type them all again.
+
+- **Copy a milestone**, with or without its tasks.
+- **Copy a set of tasks**: pick the tasks, type a label for each round (`Interview 2`, `Interview 3`), and STAPLE creates them all for you.
+
+![](copy-milestone.png){fig-alt="The buttons at the top of a milestone page, including Copy Milestone" .lightbox}
+
+![](copy-set.png){fig-alt="The Project Tasks board with a Copy Set of Tasks button next to Create New Task" .lightbox}
+
+Just need one more of something? **Copy Task** is still right there on the task page.
+
+![](copy-task.png){fig-alt="The buttons at the top of a task page, including Copy Task" .lightbox}
+
+Copies start fresh, with nobody assigned and nothing marked done.

@@ -1,0 +1,50 @@
+---
+title: "Bulk Edits and Clearer Roles"
+description: "Change many tasks at once and see who is doing what by role"
+author:
+  - name: Erin Buchanan
+    url: https://aggieerin.com
+    orcid: 0000-0002-9689-4189
+date: 12-16-2026
+categories: [updates]
+citation:
+  url: posts/2026-12-16-roles-and-bulk-edit
+image: "../preview_staple.png"
+draft: false
+
+format:
+  html:
+    page-layout: full
+---
+
+## Set It Once
+
+Project managers have a new **Bulk Edit** tab on the Tasks page. Pick your tasks, then set their status, milestone, start date or deadline, or add contributors, teams and tags, all in one go.
+
+![](bulk-edit-select.png){fig-alt="The Bulk Edit tab, with a searchable table of tasks and a checkbox beside each one" .lightbox}
+
+![](bulk-edit-change.png){fig-alt="The fields for changing selected tasks: status, milestone, dates, contributors, teams and tags" .lightbox}
+
+## Who Does What
+
+The Roles page now has a **View by Role** option that lists the tasks and contributors for each role.
+
+![](view-by-role.png){fig-alt="The View by Role page, showing the tasks given the Visualization role" .lightbox}
+
+Assigning roles is easier too. A new **Assign Teams** tab gives a role to everyone on a team, and selecting rows works across your search results and pages.
+
+## A Clearer Contributor Page
+
+- See the roles a person has been given, plus the roles on their completed and uncompleted tasks.
+- Approve work straight from their task list.
+
+![](contributor-roles.png){fig-alt="The Roles card on a contributor page, listing assigned roles and roles from completed and uncompleted tasks" .lightbox}
+
+## Little Fixes
+
+- Lots of small fixes! 
+
+## Safer Accounts
+
+- We tightened how account and project information is protected.
+- We also updated with the recent security flaws in things like PHP, etc. 

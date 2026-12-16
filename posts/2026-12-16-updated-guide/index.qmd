@@ -1,0 +1,28 @@
+---
+title: "A Fresh New Guide"
+description: "New to STAPLE? Start here"
+author:
+  - name: Erin Buchanan
+    url: https://aggieerin.com
+    orcid: 0000-0002-9689-4189
+date: 12-16-2026
+categories: [updates]
+citation:
+  url: posts/2026-12-16-updated-guide
+image: "../preview_staple.png"
+draft: false
+
+format:
+  html:
+    page-layout: full
+---
+
+## New to STAPLE? Start Here
+
+We gave the [STAPLE guide](https://staplescience.com/documentation/) a refresh, so you spend less time guessing and more time doing research.
+
+- **A new [Getting Started](https://staplescience.com/documentation/getting-started.html) chapter** walks you from signing up to your first completed task, with pictures at every step.
+- **The new features are in there**: the form builder tools, quicker ways to complete tasks, and copying tasks and milestones.
+- **Fresh screenshots** for [MARKER](https://staplescience.com/documentation/marker.html), too.
+
+Send it to your newest lab member. They'll thank you.

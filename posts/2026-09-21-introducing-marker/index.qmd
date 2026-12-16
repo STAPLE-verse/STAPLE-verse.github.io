@@ -1,0 +1,60 @@
+---
+title: "Introducing MARKER"
+description: "A home for creating, sharing, and citing metadata templates"
+author:
+  - name: Erin Buchanan
+    url: https://aggieerin.com
+    orcid: 0000-0002-9689-4189
+date: 09-21-2026
+categories: [updates]
+citation:
+  url: posts/2026-09-21-introducing-marker
+image: "../preview_staple.png"
+draft: false
+
+format:
+  html:
+    page-layout: full
+---
+
+## Meet MARKER
+
+Ever built the perfect set of questions, then watched it disappear into a project folder, never to be seen again? [MARKER](https://marker.staplescience.com) is the newest member of the STAPLE family, a home for your metadata templates.
+
+STAPLE is where you fill in metadata. MARKER is where you design it, share it, and get credit for it.
+
+## Your Own Collection
+
+Think of it like a reference manager for templates. Start from a blank page with Form Studio, or bring over a form you already made in STAPLE. Your STAPLE project stays exactly as it was.
+
+![](collection.jpg){fig-alt="The My Collection page in MARKER, with tabs for owned, shared, archived, and published templates" .lightbox}
+
+## Better Together
+
+Invite others to edit or look over a template, even if you don't share a STAPLE project. A version history lets you compare drafts or bring an old one back.
+
+Credit where it's due, too: list everyone who helped, with their roles and ORCID iDs.
+
+![](contributors.png){fig-alt="The contributors list in MARKER, showing a name, Author and Creator roles, an ORCID iD, and an Add Contributor button" .lightbox}
+
+## Publish It and Get Cited
+
+A short three-step guide helps you describe your template, credit your contributors, and publish. Each published version gets a permanent identifier, so people can cite exactly what they used.
+
+![](publish.jpg){fig-alt="The first step of publishing in MARKER, asking for domain, language, license, and keywords" .lightbox}
+
+## Borrow from the Community
+
+Anyone can browse published templates, no account needed. Found one that's almost right? **Fork it**, adapt it to your study, and the original stays credited.
+
+![](home.png){fig-alt="The MARKER home page, listing recently published templates with their version, author, and license" .lightbox}
+
+Search by keyword or contributor, filter to your field, and save the searches you run often.
+
+![](explore.png){fig-alt="The MARKER Explore page, with a search box, popular keywords, filters, and saved searches" .lightbox}
+
+## Give It a Try
+
+Sign in at [marker.staplescience.com](https://marker.staplescience.com) with your STAPLE account. The [MARKER guide](https://staplescience.com/documentation/marker.html) walks you through everything.
+
+Thank you to [ORCA](https://orcaopen.org/), whose Catalytic Award funded MARKER!

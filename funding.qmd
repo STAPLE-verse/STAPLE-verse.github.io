@@ -13,6 +13,14 @@ knitr::include_graphics("pics/NASA_logo.png")
 
 STAPLE received funding from [NASA](https://www.nasa.gov/) through the [Open Science Initiative](https://science.nasa.gov/open-science-overview) within the [ROSE program](https://science.nasa.gov/researchers/sara/grant-solicitations) (October 2023-October 2024). This funding allows for the development of the minimal viable product of the open-source project management system proposed by PIs for STAPLE.
 
+### Open Research Community Accelerator (ORCA)
+
+```{r echo = F, fig.align='center', out.width="20%"}
+knitr::include_graphics("pics/orca_logo.png")
+```
+
+MARKER was funded by a Catalytic Award from the [Open Research Community Accelerator (ORCA)](https://orcaopen.org/) through its [Open Scholarship Catalytic Awards Program](https://orcaopen.org/work/open-scholarship-catalytic-awards-program). The award supports STAPLE Metadata Commons, where researchers can create, share, and reuse metadata templates.
+
 ### Psychological Science Accelerator
 
 ```{r echo = F, fig.align='center', out.width="15%"}

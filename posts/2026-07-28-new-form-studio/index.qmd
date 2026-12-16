@@ -1,0 +1,52 @@
+---
+title: "A New Form Studio"
+description: "A rebuilt form builder, shared by STAPLE and MARKER"
+author:
+  - name: Erin Buchanan
+    url: https://aggieerin.com
+    orcid: 0000-0002-9689-4189
+date: 07-28-2026
+categories: [updates]
+citation:
+  url: posts/2026-07-28-new-form-studio
+image: "../preview_staple.png"
+draft: false
+
+format:
+  html:
+    page-layout: full
+---
+
+## Building Forms Just Got Nicer
+
+We've all done it: built a long questionnaire, deleted the wrong question, and said a few words we won't print here. Meet **Form Studio**, our new form builder for STAPLE, with a cleaner look and smoother drag and drop.
+
+## Experiment Away
+
+Changed your mind? **Undo and redo** have your back. Try a new question order, delete a section, then bring it right back.
+
+![](toolbar.png){fig-alt="The Form Studio builder with Undo, Redo, Copy from, and Save Form buttons in a toolbar above the form details" .lightbox}
+
+## Stop Retyping Things
+
+- **Duplicate** a question, answer choices and all. Perfect for those "one more scale item" moments.
+- **Copy questions from your other forms**, so your favorite demographics block only has to be written once.
+- **Upload your answer options** from a spreadsheet (CSV) or text file. No more typing out 50 states by hand.
+
+![](import-options.png){fig-alt="A dropdown question with an Import options from a file button, and copy and delete icons at the bottom" .lightbox}
+
+## Keep Your Place
+
+Long form? The toolbar **follows you down the page**, so Save is always within reach. Collapse everything to see the big picture, then open just the part you're working on.
+
+![](long-form.png){fig-alt="A long form with every question collapsed, and Expand all, Collapse all, and Save Form in the toolbar" .lightbox}
+
+## Everything in Its Place
+
+Your Forms page helps you stay tidy too. Sort forms into **folders**, add **tags**, and see at a glance which ones are **in use**, so you don't delete something a task is counting on.
+
+![](forms-page.png){fig-alt="The STAPLE Forms page, showing forms with folders, tags, and in use labels" .lightbox}
+
+## Give It a Try
+
+Open the Forms page in STAPLE, start a new form, and click around. You can't break anything that undo can't fix.

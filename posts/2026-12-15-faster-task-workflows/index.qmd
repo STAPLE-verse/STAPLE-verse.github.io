@@ -1,0 +1,51 @@
+---
+title: "Faster Task Workflows"
+description: "Quicker filters, one-click completion, and quieter notifications"
+author:
+  - name: Erin Buchanan
+    url: https://aggieerin.com
+    orcid: 0000-0002-9689-4189
+date: 12-15-2026
+categories: [updates]
+citation:
+  url: posts/2026-12-15-faster-task-workflows
+image: "../preview_staple.png"
+draft: false
+
+format:
+  html:
+    page-layout: full
+---
+
+## Less Clicking, More Doing
+
+You asked for quicker ways to work through tasks, so here they are.
+
+## Check It Off Right There
+
+The new **My Part** column lets you mark your part done straight from the list, or jump into the form, without opening each task.
+
+![](all-tasks.png){fig-alt="The Tasks page, with Overdue, Unread, and Done switches and a My Part column" .lightbox}
+
+## Find What Matters
+
+Flip a switch to narrow the list:
+
+- **Overdue**: what needs attention now.
+- **Unread**: tasks with comments you haven't seen.
+- **Done**: show or hide what you've finished.
+- **My Tasks**: on a project's Board and Table, see only your own.
+
+You can also search, filter and sort by column, and it now works across your whole list, not only the page you're on.
+
+![](project-table.png){fig-alt="A project's task table, with My Tasks, Overdue, and Done switches and filters on each column" .lightbox}
+
+## Manage It All from the Task Page
+
+Update status right in the table. Project managers can approve work there too, and the approval ring shows where things stand.
+
+![](task-page.png){fig-alt="A task page with completion and approval rings and a table with status switches and approval drop-downs" .lightbox}
+
+## Make It Yours
+
+In your profile, you can **hide done tasks** by default and **turn off notifications about your own activity**.
